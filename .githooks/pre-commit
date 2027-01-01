@@ -1,0 +1,3 @@
+#!/bin/sh
+# Check the staged patch, even when the working tree has other edits.
+exec git diff --cached --check
